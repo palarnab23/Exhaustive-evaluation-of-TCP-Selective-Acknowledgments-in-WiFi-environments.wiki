@@ -1,0 +1,6 @@
+# This is a wiki for assignment #5 in CS-821
+## Weekly Progress
+### Week 1 (March 11 - 17, 2018)
+
+* Made a Github repository for this project, and added other members of group as collaborator.
+* Cloned ns-3 in our machines and performed initial commit.
