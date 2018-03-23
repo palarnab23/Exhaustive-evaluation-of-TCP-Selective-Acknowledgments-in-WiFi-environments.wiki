@@ -4,4 +4,10 @@
 
 * Made a Github repository for this project, and added other members of group as collaborator.
 * Cloned ns-3 in our machines and performed initial commit.
-* Start reading the concept of TCP-SAC .
+* Start reading the concept of TCP-SACK.
+
+### Week 2 (March 18 - 24, 2018)
+
+* Built a simple network topology.
+* Used TCP as protocol and installed PacketSinkApplication and OnOffApplication on nodes.
+* Used AarfWifiManager as RAA.
