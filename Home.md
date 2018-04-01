@@ -11,3 +11,9 @@
 * Built a simple network topology.
 * Used TCP as protocol and installed PacketSinkApplication and OnOffApplication on nodes.
 * Used AarfWifiManager as RAA.
+
+### Week 3(March 25-1 April,2018)
+
+* Discussed with class about topolgy
+* Start reading how to create topology
+* Added a simple wifi-topology 
