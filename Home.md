@@ -21,3 +21,7 @@
 ### Week 4 (April 2-8 April,2018)
 * Built a final topology.
 * Added YansErrorRateModel in topology
+
+### Week 5 (April 8-14 April,2018)
+* Updated PropagationLossModel to JakesPropagationLossModel
+* Calculated Throughput using and without using SACK.
